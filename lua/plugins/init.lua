@@ -15,23 +15,23 @@ return {
       require "configs.lspconfig"
     end,
   },
-  --
-  -- {
-  -- 	"williamboman/mason.nvim",
-  -- 	opts = {
-  -- 		ensure_installed = {
-  -- 			"lua-language-server", "stylua",
-  -- 			"html-lsp", "css-lsp" , "prettier"
-  -- 		},
-  -- 	},
-  -- },
-  --
+
+  {
+  	"williamboman/mason.nvim",
+  	opts = {
+  		ensure_installed = {
+  			"lua-language-server", "stylua",
+  			"clangd", "jedi-language-server"
+  		},
+  	},
+  },
+
   {
   	"nvim-treesitter/nvim-treesitter",
   	opts = {
       auto_install = true,
   		ensure_installed = {
-  			"vim", "lua", "vimdoc",
+  			"vim", "lua", "vimdoc", "python",
        "c", "cpp", "make", "cmake", "bash"
   		},
   	},
