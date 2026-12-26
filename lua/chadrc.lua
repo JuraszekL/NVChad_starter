@@ -5,12 +5,16 @@
 local M = {}
 
 M.ui = {
-	theme = "catppuccin",
+	-- theme = "aquarium",
 
     statusline = {
     theme = "minimal",
     separator_style = "round",
     }
+}
+
+M.base46 = {
+  theme = "solarized_osaka",
 }
 
 return M
